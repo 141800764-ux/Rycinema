@@ -1,0 +1,7 @@
+D:\RyCinema\RyCinema\obj\Debug\RyCinema.csproj.AssemblyReference.cache
+D:\RyCinema\RyCinema\obj\Debug\RyCinema.csproj.CoreCompileInputs.cache
+D:\RyCinema\RyCinema\bin\RyCinema.dll.config
+D:\RyCinema\RyCinema\bin\RyCinema.dll
+D:\RyCinema\RyCinema\bin\RyCinema.pdb
+D:\RyCinema\RyCinema\obj\Debug\RyCinema.dll
+D:\RyCinema\RyCinema\obj\Debug\RyCinema.pdb

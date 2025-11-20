@@ -1,0 +1,117 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin.master.cs" Inherits="RyCinema.Admin" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style1 {
+            width: 873px;
+            height: 141px;
+        }
+        body{
+            background-image: url('images/CinemaAdminPic.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            width:150px;
+            height:200px;
+            background-color:aqua;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
+                <table style="width:100%;">
+                    <tr>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;</td>
+                        <td>
+                            <h1 style="background-color:darkkhaki;">Welcome to RyCinema Admin Page For all your admin work!!</h1>
+                        </td>
+                        <td>&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;</td>
+                        <td>
+                            <img alt="RycinemaLogoAdmin" class="auto-style1" src="images/RyCinemaLogo.png" /></td>
+                        <td>&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;</td>
+                        <td>
+                            <asp:Menu ID="Menu1" runat="server" Orientation="Horizontal" BackColor="#9999FF" BorderColor="#0000CC" ForeColor="#003300">
+                                <Items>
+                                    <asp:MenuItem NavigateUrl="~/AdminPage.aspx" Text="Admin Login     |" Value="Admin Login"></asp:MenuItem>
+                                    <asp:MenuItem NavigateUrl="~/Delete.aspx" Text="Delete Item     |" Value="Delete Item"></asp:MenuItem>
+                                    <asp:MenuItem NavigateUrl="~/NewUser.aspx" Text="Add Movie     |" Value="Add Movie"></asp:MenuItem>
+                                    <asp:MenuItem NavigateUrl="~/UpdateMovie.aspx" Text="Update Product Details     |" Value="Update Product Details"></asp:MenuItem>
+                                    <asp:MenuItem NavigateUrl="~/NewUser.aspx" Text="Add a Movie     " Value="Add a Movie"></asp:MenuItem>
+                                </Items>
+                            </asp:Menu>
+                        </td>
+                        <td>&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                        <td>
+                            <asp:Button ID="Button1" runat="server" BackColor="#999966" BorderColor="#000066" Height="153px" OnClick="Button1_Click" Text="Go Back To Home Page!" Width="198px" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                        <td>&nbsp;</td>
+                    </tr>
+                </table>
+            
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server"></asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
