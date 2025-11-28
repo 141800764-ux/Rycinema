@@ -49,7 +49,7 @@
                             <asp:Menu ID="Menu1" runat="server" BackColor="#00CC99" BorderColor="#333399" Height="20px" ItemWrap="True" Orientation="Horizontal" Width="700px">
                                 <Items>
                                     <asp:MenuItem NavigateUrl="~/Home.aspx" Text="HOME       |" Value="HOME"></asp:MenuItem>
-                                    <asp:MenuItem NavigateUrl="~/Shop.aspx" Text="BOOK &amp; PURCHASE          |" Value="BOOK &amp; PURCHASE"></asp:MenuItem>
+                                    <asp:MenuItem NavigateUrl="~/index.aspx" Text="BOOK &amp; PURCHASE          |" Value="BOOK &amp; PURCHASE"></asp:MenuItem>
                                     <asp:MenuItem NavigateUrl="~/ContactUs.aspx" Text="CONTACT US          |" Value="CONTACT US"></asp:MenuItem>
                                     <asp:MenuItem NavigateUrl="~/Login.aspx" Text="LOGIN          |" Value="LOGIN"></asp:MenuItem>
                                     <asp:MenuItem NavigateUrl="~/ReviewPage.aspx" Text="WRITE A REVIEW!          |" Value="WRITE A REVIEW!"></asp:MenuItem>

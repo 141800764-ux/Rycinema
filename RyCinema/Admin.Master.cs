@@ -16,7 +16,7 @@ namespace RyCinema
 
         protected void Button1_Click(object sender, EventArgs e)
         {
-            Response.Redirect("Home.aspx");
+            Response.Redirect("index.aspx");
         }
     }
 }

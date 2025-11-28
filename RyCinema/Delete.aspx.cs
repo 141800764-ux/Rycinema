@@ -36,5 +36,6 @@ namespace RyCinema
             BtnConfirm.Visible = false;
             lblRecCancelled.Visible = true;
         }
+        //DELETE BY PRODUCT CODE
     }
 }

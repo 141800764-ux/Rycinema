@@ -59,7 +59,6 @@ img {vertical-align: middle;}
   to {opacity: 1}
 }
 
-/* On smaller screens, decrease text size */
 @media only screen and (max-width: 300px) {
   .text {font-size: 11px}
 }
@@ -207,16 +206,16 @@ img {vertical-align: middle;}
                 <br />
                 <br />
                 <br />
-                <asp:ImageButton ID="ImageButton1" runat="server" Height="200px" ImageUrl="~/images/lilo&amp;StitchMovie.jpg" PostBackUrl="~/Shop.aspx" Width="200px" />
+                <asp:ImageButton ID="ImageButton1" runat="server" Height="200px" ImageUrl="~/images/lilo&amp;StitchMovie.jpg" PostBackUrl="~/index.aspx" Width="200px" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
                 <asp:ImageButton ID="ImageButton2" runat="server" Height="200px" ImageUrl="~/images/F1Movie.jpg" PostBackUrl="~/Shop.aspx" Width="200px" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                <asp:ImageButton ID="ImageButton3" runat="server" Height="200px" ImageUrl="~/images/FourLettersofLoveMovie.jpg" PostBackUrl="~/Shop.aspx" Width="200px" />
+                <asp:ImageButton ID="ImageButton3" runat="server" Height="200px" ImageUrl="~/images/FourLettersofLoveMovie.jpg" PostBackUrl="~/index.aspx" Width="200px" />
             </td>
         </tr>
         <tr>
             <td class="auto-style1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                <asp:ImageButton ID="ImageButton4" runat="server" Height="200px" ImageUrl="~/images/ChooseMovie.jpg" PostBackUrl="~/Shop.aspx" Width="200px" />
+                <asp:ImageButton ID="ImageButton4" runat="server" Height="200px" ImageUrl="~/images/ChooseMovie.jpg" PostBackUrl="~/index.aspx" Width="200px" />
             </td>
         </tr>
         <tr>

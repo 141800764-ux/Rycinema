@@ -94,6 +94,7 @@
     <Content Include="images\TheFantasticFourFirstStepsMovie.jpg" />
     <Content Include="images\TheNakedGunMovie.jpg" />
     <Content Include="images\WatchingAmoviePic.jpg" />
+    <Content Include="index.aspx" />
     <Content Include="Login.aspx" />
     <Content Include="NewUser.aspx" />
     <Content Include="PaymentPage.aspx" />
@@ -101,6 +102,7 @@
     <Content Include="ReviewPage.aspx" />
     <Content Include="Shop.aspx" />
     <Content Include="UpdateMovie.aspx" />
+    <Content Include="ViewCart.aspx" />
     <Content Include="Web.config" />
     <Content Include="Delete.aspx" />
   </ItemGroup>
@@ -139,6 +141,13 @@
     </Compile>
     <Compile Include="Home.aspx.designer.cs">
       <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="index.aspx.cs">
+      <DependentUpon>index.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="index.aspx.designer.cs">
+      <DependentUpon>index.aspx</DependentUpon>
     </Compile>
     <Compile Include="Login.aspx.cs">
       <DependentUpon>Login.aspx</DependentUpon>
@@ -203,6 +212,13 @@
     </Compile>
     <Compile Include="UpdateMovie.aspx.designer.cs">
       <DependentUpon>UpdateMovie.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewCart.aspx.cs">
+      <DependentUpon>ViewCart.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewCart.aspx.designer.cs">
+      <DependentUpon>ViewCart.aspx</DependentUpon>
     </Compile>
   </ItemGroup>
   <ItemGroup>

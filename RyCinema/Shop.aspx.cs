@@ -1,8 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Web;
-using System.Web.UI;
 using System.Web.UI.WebControls;
 
 namespace RyCinema
@@ -11,25 +7,16 @@ namespace RyCinema
     {
         protected void Page_Load(object sender, EventArgs e)
         {
-
         }
-
-
 
         protected void DataList1_ItemCommand(object source, DataListCommandEventArgs e)
         {
-            int i;
-
-            foreach (DataListItem item in DataList1.Items)
+            if (e.CommandName == "SelectMovie")
             {
-                DataList1.SelectedIndex = e.Item.ItemIndex;
-                i = DataList1.SelectedIndex;
-                Session["MovieCode"] = ((Label)DataList1.SelectedItem.FindControl("MovieCodeLabel")).Text; 
+                // Store MovieCode in session
+                Session["MovieCode"] = e.CommandArgument.ToString();
+                Response.Redirect("ProductDetails.aspx");
             }
-            Response.Redirect("ProductDetails.aspx");
         }
-
-
-
     }
 }

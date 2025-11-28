@@ -27,7 +27,7 @@ namespace RyCinema
             for (int i = 0; i < GridView1.Rows.Count; i++)
 
 
-                if ((username == GridView1.Rows[i].Cells[4].Text) && (password == GridView1.Rows[i].Cells[5].Text))
+                if ((username == GridView1.Rows[i].Cells[5].Text) && (password == GridView1.Rows[i].Cells[4].Text))
                 {
                     Response.Redirect("Home.aspx");
                 }

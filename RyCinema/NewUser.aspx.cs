@@ -36,6 +36,7 @@ namespace RyCinema
 
         protected void BtnAddnew_Click(object sender, EventArgs e)
         {
+            //FILE UPLOAD TO FOLDER
             if (fu.PostedFile != null)
             {
                 string image = Path.GetFileName(fu.PostedFile.FileName);

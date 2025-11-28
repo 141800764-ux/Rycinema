@@ -1,14 +1,21 @@
 ﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Site1.Master" AutoEventWireup="true" CodeBehind="ReviewPage.aspx.cs" Inherits="RyCinema.ReviewPage" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
     <style type="text/css">
+        
         .auto-style5 {
-            width: 2755%;
-            height: 780px;
-        }
+    width: 100%;
+    height: auto;
+}
+.auto-style6 {
+    width: 80%; /* or 100% if you prefer */
+    height: auto;
+    margin: 20px auto; /* centers table with some spacing from top */
+}
+
     </style>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
-    <table class="auto-style5">
+    <table class="auto-style6">
         <tr>
             <td colspan="3"><h1>Write Your Review Here</h1></td>
         </tr>
